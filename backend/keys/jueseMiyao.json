@@ -1,0 +1,20 @@
+{
+  "gongyingshang": {
+    "juese": "gongyingshang",
+    "mingcheng": "海外供应商",
+    "gongyao": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEABxgbBPZMru5cQ+7vOiu9RD2xDnGz+Dqc3caB7GTpsA4=\n-----END PUBLIC KEY-----\n",
+    "siyao": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIO3FGPPCQJ6llnztHoP8GS0RMCgDbtutMSU9uXN1doL/\n-----END PRIVATE KEY-----\n"
+  },
+  "wuliu": {
+    "juese": "wuliu",
+    "mingcheng": "保税物流仓",
+    "gongyao": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAdNYDJWOuAayu6/thmgx/0UnSDHqRldAL8oWRKnokrZ4=\n-----END PUBLIC KEY-----\n",
+    "siyao": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIMT02dEx4zeigSmj19MgB+wKZWRJyESoJbIow0rtSqqZ\n-----END PRIVATE KEY-----\n"
+  },
+  "haiguan": {
+    "juese": "haiguan",
+    "mingcheng": "自贸港海关",
+    "gongyao": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAZBClvnZS32Pz9PBtRSBNV+6a1THpb/D8O8LjX/sjhVk=\n-----END PUBLIC KEY-----\n",
+    "siyao": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEICLQNMZUViquvdgkl8yvT8pvymws6GljZr+Dr5KvBQdw\n-----END PRIVATE KEY-----\n"
+  }
+}
